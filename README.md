@@ -1,9 +1,9 @@
 # zainasyed.me
 
-Personal portfolio site for **Zain Syed**, served with GitHub Pages from this repository.
+Personal portfolio site for **Zain Syed**, served with GitHub Pages.
 
-- Site: [zainasyed.me](https://zainasyed.me)
-- GitHub Pages fallback: [zain-syed01.github.io](https://zain-syed01.github.io)
+- Live: [zainasyed.me](https://zainasyed.me)
+- Fallback: [zain-syed01.github.io](https://zain-syed01.github.io)
 
 ## Local preview
 
@@ -11,4 +11,4 @@ Personal portfolio site for **Zain Syed**, served with GitHub Pages from this re
 python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000`.
+Open `http://localhost:8000`.

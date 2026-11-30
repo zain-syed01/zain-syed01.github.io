@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Zain Syed — CS Student Portfolio</title>
+    <title>Zain Syed — Software Engineering Portfolio</title>
     <meta
       name="description"
-      content="Zain Syed is a Computer Science student at the University of Houston building projects in software, AI, cybersecurity, and cloud."
+      content="Zain Syed is a Computer Science student at the University of Houston building software across full-stack, AI, cybersecurity, and cloud."
     />
     <link rel="canonical" href="https://zainasyed.me/" />
     <meta property="og:title" content="Zain Syed" />
@@ -16,11 +16,11 @@
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://zainasyed.me/" />
-    <meta property="og:image" content="https://zainasyed.me/assets/projects/equity-terminal.jpg" />
+    <meta property="og:image" content="https://zainasyed.me/assets/projects/neo-dashboard.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -30,10 +30,14 @@
 
     <header class="site-header">
       <div class="shell header-inner">
-        <a class="wordmark" href="#top" aria-label="Zain Syed home">Zain Syed</a>
-        <nav class="nav" aria-label="Primary">
-          <a href="#about">About</a>
+        <a class="wordmark" href="#top">Zain Syed</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          Menu
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="#experience">Experience</a>
           <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
           <a href="#contact">Contact</a>
         </nav>
       </div>
@@ -44,10 +48,20 @@
         <div class="hero-atmosphere" aria-hidden="true"></div>
         <div class="shell hero-layout">
           <div class="hero-copy">
+            <img
+              class="hero-portrait"
+              src="assets/zain-syed.jpg"
+              alt="Portrait of Zain Syed"
+              width="200"
+              height="200"
+              decoding="async"
+              fetchpriority="high"
+            />
+            <p class="hero-kicker reveal">University of Houston · CS · May 2028</p>
             <h1 id="hero-name" class="hero-name reveal">Zain Syed</h1>
             <p class="hero-lede reveal">
-              CS student at the University of Houston building across software, AI,
-              cybersecurity, and cloud.
+              CS student building across software, AI, cybersecurity, and cloud —
+              with shipped full-stack apps, live demos, and hands-on systems work.
             </p>
             <div class="hero-actions reveal">
               <a class="btn btn-primary" href="#projects">View projects</a>
@@ -64,34 +78,40 @@
         </div>
       </section>
 
-      <section class="section about" id="about" aria-labelledby="about-title">
+      <section class="section experience" id="experience" aria-labelledby="experience-title">
         <div class="shell">
           <div class="section-intro reveal">
-            <h2 id="about-title">About</h2>
+            <h2 id="experience-title">Experience</h2>
+            <p>Recent roles where I supported real systems and learned by shipping.</p>
           </div>
-          <div class="about-details reveal">
-            <dl class="detail-list">
-              <div>
-                <dt>Education</dt>
-                <dd>B.S. Computer Science, University of Houston · GPA 3.51 · Dean’s List (Fall 2024)</dd>
+
+          <ol class="timeline">
+            <li class="timeline-item reveal">
+              <div class="timeline-meta">
+                <h3>IT &amp; Systems Support</h3>
+                <p class="timeline-place">PresentMind Psychiatry · Katy, TX</p>
+                <p class="timeline-when">Aug 2026 – Present</p>
               </div>
-              <div>
-                <dt>Focus</dt>
-                <dd>Software engineering, applied AI, cybersecurity, and cloud infrastructure</dd>
+              <ul class="timeline-points">
+                <li>On-call IT support for a clinical office: workstation setup, wireless printer/driver config, and mobile device cleanup.</li>
+                <li>Migrated Google Workspace to direct admin control and configured HIPAA-oriented security (2FA, sharing limits, permissions).</li>
+                <li>Deployed clinical communication tools including Google Voice routing, contact sync, online fax, and Doximity AI scribe.</li>
+              </ul>
+            </li>
+
+            <li class="timeline-item reveal">
+              <div class="timeline-meta">
+                <h3>IoT Cyber Defense Extern</h3>
+                <p class="timeline-place">Extern · partnered with Hydroficient · Remote</p>
+                <p class="timeline-when">Mar 2026 – May 2026</p>
               </div>
-              <div>
-                <dt>Recently</dt>
-                <dd>
-                  IoT Cyber Defense Extern with Hydroficient — anomaly detection,
-                  MQTT hardening, and real-time alerting
-                </dd>
-              </div>
-              <div>
-                <dt>Credentials</dt>
-                <dd>CompTIA A+ · Google Cybersecurity Certificate</dd>
-              </div>
-            </dl>
-          </div>
+              <ul class="timeline-points">
+                <li>Applied Isolation Forest on IoT pressure/flow telemetry (0.757 F1, 0.736 precision, 0.780 recall).</li>
+                <li>Hardened an MQTT pipeline to 100% attack rejection at +0.4 ms latency with mTLS, freshness, counters, and signing.</li>
+                <li>Built a real-time dashboard that turned model/security detections into actionable incident alerts.</li>
+              </ul>
+            </li>
+          </ol>
         </div>
       </section>
 
@@ -99,15 +119,84 @@
         <div class="shell">
           <div class="section-intro reveal">
             <h2 id="projects-title">Projects</h2>
-            <p>A few builds that show how I think about systems end to end.</p>
+            <p>Featured builds from coursework and personal work — click a preview to open the live demo.</p>
           </div>
 
           <ul class="project-list">
             <li class="project reveal">
-              <a class="project-media" href="https://multi-llm-stock-analysis.vercel.app" target="_blank" rel="noopener noreferrer">
+              <a
+                class="project-media"
+                href="https://zoodb-cdg9cbfrd5dafvgd.spaincentral-01.azurewebsites.net"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="assets/projects/zootopia.jpg"
+                  alt="Zootopia zoo management platform public landing page"
+                  width="1200"
+                  height="600"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <div class="project-body">
+                <div class="project-meta">
+                  <h3>Zootopia Zoo Management Platform</h3>
+                  <p class="project-tags">React · Express · Prisma · MySQL · Azure · GitHub Actions</p>
+                </div>
+                <p class="project-desc">
+                  Team full-stack platform with a 17-table MySQL schema, triggers, and reporting views
+                  for capacity, inventory, and ticketing — plus JWT auth and Azure App Service deploy.
+                </p>
+                <div class="project-links">
+                  <a href="https://github.com/zain-syed01/cosc3380-team-project-zootopia" target="_blank" rel="noopener noreferrer">GitHub</a>
+                  <a href="https://zoodb-cdg9cbfrd5dafvgd.spaincentral-01.azurewebsites.net" target="_blank" rel="noopener noreferrer">Live demo</a>
+                </div>
+              </div>
+            </li>
+
+            <li class="project reveal">
+              <a
+                class="project-media"
+                href="https://neo-detection-dashboard.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="assets/projects/neo-dashboard.jpg"
+                  alt="NEO Detection dashboard with NASA near-Earth object metrics and chart"
+                  width="1200"
+                  height="600"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <div class="project-body">
+                <div class="project-meta">
+                  <h3>NEO Detection &amp; Alert Dashboard</h3>
+                  <p class="project-tags">Next.js · TypeScript · Supabase · Recharts · Vitest</p>
+                </div>
+                <p class="project-desc">
+                  Live NASA NeoWs dashboard that normalizes close-approach data, ranks objects with a
+                  transparent 0–100 threat score, and stores watchlists behind Supabase RLS.
+                </p>
+                <div class="project-links">
+                  <a href="https://github.com/zain-syed01/NEO-Detection-Dashboard" target="_blank" rel="noopener noreferrer">GitHub</a>
+                  <a href="https://neo-detection-dashboard.vercel.app" target="_blank" rel="noopener noreferrer">Live demo</a>
+                </div>
+              </div>
+            </li>
+
+            <li class="project reveal">
+              <a
+                class="project-media"
+                href="https://multi-llm-stock-analysis.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <img
                   src="assets/projects/equity-terminal.jpg"
-                  alt="Equity Research Terminal dashboard analyzing AAPL"
+                  alt="Equity Research Terminal idle dashboard"
                   width="1200"
                   height="600"
                   loading="lazy"
@@ -120,41 +209,12 @@
                   <p class="project-tags">LangGraph · FastAPI · ChromaDB · PostgreSQL · Next.js</p>
                 </div>
                 <p class="project-desc">
-                  Full-stack research dashboard that runs parallel LLM agents for
-                  fundamentals and news analysis, then audits ratings with deterministic
-                  guardrails and caches dossiers for fast repeat lookups.
+                  Parallel LLM agents for fundamentals and news analysis, with deterministic
+                  guardrails and a cached dossier pipeline deployed on Render and Vercel.
                 </p>
                 <div class="project-links">
                   <a href="https://github.com/zain-syed01/multi_llm_stock_analysis" target="_blank" rel="noopener noreferrer">GitHub</a>
                   <a href="https://multi-llm-stock-analysis.vercel.app" target="_blank" rel="noopener noreferrer">Live demo</a>
-                </div>
-              </div>
-            </li>
-
-            <li class="project reveal">
-              <a class="project-media" href="https://ai-resume-scanner-c2stpro49jexrbmgsy39kr.streamlit.app" target="_blank" rel="noopener noreferrer">
-                <img
-                  src="assets/projects/resume-scanner.jpg"
-                  alt="AI Resume Scanner upload and job description UI"
-                  width="1200"
-                  height="600"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </a>
-              <div class="project-body">
-                <div class="project-meta">
-                  <h3>AI Resume Scanner</h3>
-                  <p class="project-tags">Python · Gemini · Streamlit · FastAPI · ChromaDB</p>
-                </div>
-                <p class="project-desc">
-                  RAG-powered applicant screening tool that indexes resumes, scores fit
-                  against a job description, and returns skill gaps plus revision
-                  suggestions through a Streamlit UI and FastAPI backend.
-                </p>
-                <div class="project-links">
-                  <a href="https://github.com/zain-syed01/ai-resume-scanner" target="_blank" rel="noopener noreferrer">GitHub</a>
-                  <a href="https://ai-resume-scanner-c2stpro49jexrbmgsy39kr.streamlit.app" target="_blank" rel="noopener noreferrer">Live demo</a>
                 </div>
               </div>
             </li>
@@ -166,68 +226,11 @@
                   <p class="project-tags">Vagrant · Wazuh · Sysmon · Active Directory · MITRE ATT&amp;CK</p>
                 </div>
                 <p class="project-desc">
-                  Virtualized detection lab with Windows AD telemetry, Sysmon, and Wazuh —
-                  including Kerberoasting emulation and a custom high-severity detection
-                  rule for RC4 ticket requests.
+                  Virtualized detection lab with Windows AD telemetry and custom Wazuh rules,
+                  including Kerberoasting emulation and high-severity ticket-request alerts.
                 </p>
                 <div class="project-links">
                   <a href="https://github.com/zain-syed01/soc-homelab" target="_blank" rel="noopener noreferrer">GitHub</a>
-                </div>
-              </div>
-            </li>
-
-            <li class="project reveal">
-              <a class="project-media" href="https://ml-lab01.streamlit.app" target="_blank" rel="noopener noreferrer">
-                <img
-                  src="assets/projects/ml-lab.jpg"
-                  alt="Predictive maintenance classifier Streamlit demo"
-                  width="1200"
-                  height="600"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </a>
-              <div class="project-body">
-                <div class="project-meta">
-                  <h3>Predictive Maintenance Classifier</h3>
-                  <p class="project-tags">Python · scikit-learn · Pandas · Streamlit</p>
-                </div>
-                <p class="project-desc">
-                  Compared Logistic Regression and Random Forest on the AI4I 2020 dataset,
-                  lifting failure-class F1 from 0.18 to 0.72 and shipping an interactive
-                  Streamlit demo for live failure probability checks.
-                </p>
-                <div class="project-links">
-                  <a href="https://github.com/zain-syed01/ML_Lab" target="_blank" rel="noopener noreferrer">GitHub</a>
-                  <a href="https://ml-lab01.streamlit.app" target="_blank" rel="noopener noreferrer">Live demo</a>
-                </div>
-              </div>
-            </li>
-
-            <li class="project reveal">
-              <a class="project-media" href="https://hackmisso-tech.vercel.app" target="_blank" rel="noopener noreferrer">
-                <img
-                  src="assets/projects/clearrisk.jpg"
-                  alt="ClearRisk cybersecurity assessment home screen"
-                  width="1200"
-                  height="600"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </a>
-              <div class="project-body">
-                <div class="project-meta">
-                  <h3>ClearRisk</h3>
-                  <p class="project-tags">React · FastAPI · Gemini · DNS / HTTPS checks</p>
-                </div>
-                <p class="project-desc">
-                  Cyber safety questionnaire with scored risk bands, optional Gemini
-                  recommendations, and passive domain, email-auth, and HTTPS checks in a
-                  Vite + React UI.
-                </p>
-                <div class="project-links">
-                  <a href="https://github.com/zain-syed01/hackmisso-tech" target="_blank" rel="noopener noreferrer">GitHub</a>
-                  <a href="https://hackmisso-tech.vercel.app" target="_blank" rel="noopener noreferrer">Live demo</a>
                 </div>
               </div>
             </li>
@@ -239,33 +242,36 @@
         <div class="shell">
           <div class="section-intro reveal">
             <h2 id="skills-title">Skills</h2>
-            <p>Tools I reach for across coursework, externships, and personal builds.</p>
+            <p>What I use across coursework, contracts, and personal builds.</p>
           </div>
           <div class="skills-grid reveal">
             <div>
               <h3>Languages</h3>
-              <p>Python, SQL, JavaScript, TypeScript, Bash, HTML/CSS</p>
-            </div>
-            <div>
-              <h3>ML / AI</h3>
-              <p>Pandas, scikit-learn, LangGraph, ChromaDB, Gemini API</p>
+              <p>Python, SQL (PostgreSQL &amp; MySQL), JavaScript, TypeScript, Bash, HTML/CSS</p>
             </div>
             <div>
               <h3>Frameworks</h3>
-              <p>FastAPI, Streamlit, Next.js, React, Docker, Git</p>
+              <p>Next.js, React, Express, Prisma, FastAPI, Supabase, Vite, Docker, Git</p>
+            </div>
+            <div>
+              <h3>Data / ML</h3>
+              <p>Pandas, scikit-learn, Matplotlib, Isolation Forest, NASA NeoWs pipelines</p>
             </div>
             <div>
               <h3>Cloud</h3>
-              <p>AWS, Azure, Terraform, GitHub Actions, Render, Vercel</p>
+              <p>Azure, AWS, Terraform, GitHub Actions, Render, Vercel</p>
             </div>
           </div>
+          <p class="skills-certs reveal">
+            <strong>Certifications:</strong> CompTIA A+ · Google Cybersecurity Certificate
+          </p>
         </div>
       </section>
 
       <section class="section contact" id="contact" aria-labelledby="contact-title">
         <div class="shell contact-panel reveal">
           <h2 id="contact-title">Contact</h2>
-          <p>Open to internships, collaborations, and interesting problems.</p>
+          <p>Open to internships, SWE roles, and interesting collaborations.</p>
           <div class="contact-links">
             <a href="mailto:zain.alabideen.syed@gmail.com">zain.alabideen.syed@gmail.com</a>
             <a href="https://github.com/zain-syed01" target="_blank" rel="noopener noreferrer">GitHub</a>
